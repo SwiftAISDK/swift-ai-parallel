@@ -1,0 +1,18 @@
+[
+  {
+    "order": 60,
+    "providerID": "parallel",
+    "upstreamPackage": "@ai-sdk/parallel",
+    "factoryNames": [
+      "AIProviders.parallel",
+      "createParallel",
+      "parallel"
+    ],
+    "capabilities": [
+      "decision"
+    ],
+    "files": false,
+    "skills": false,
+    "notes": "Parallel 3.0.9 native web-grounded Decision V4: boolean/choice/score, full-precision answers, refusal, shared citations/excerpts, confidence/legends/usage, configurable mode/base URL, lazy x-api-key auth and structured errors. Files/box and JavaScript Workflow symbol serialization are unsupported."
+  }
+]

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "package": "swift-ai-parallel",
+  "status": "reviewed",
+  "upstream": [
+    {
+      "name": "@ai-sdk/parallel",
+      "implementation": [
+        "packages/parallel/src"
+      ],
+      "tests": [
+        "packages/parallel/src/parallel-decision-model.test.ts"
+      ]
+    }
+  ],
+  "swift": {
+    "sources": [
+      "Sources/SwiftAIParallel/DecisionParallelModel.swift",
+      "Sources/SwiftAIParallel/ParallelOptions.swift",
+      "Sources/SwiftAIParallel/ParallelProvider.swift",
+      "Sources/SwiftAIParallel/ParallelResponse.swift"
+    ],
+    "tests": [
+      "Tests/SwiftAIParallelTests/ParallelNativeTests.swift",
+      "Tests/SwiftAIParallelTests/ParallelRequestUpstreamTests.swift",
+      "Tests/SwiftAIParallelTests/ParallelResponseUpstreamTests.swift",
+      "Tests/SwiftAIParallelTests/ParallelTestSupport.swift"
+    ],
+    "resources": [
+      "Tests/SwiftAIParallelTests/Fixtures/decisions.json"
+    ]
+  },
+  "differences": [
+    {
+      "kind": "native-adaptation",
+      "reason": "Foundation AITransport and Sendable async/await replace fetch; typed AIError retains HTTP details. Environment injection and per-request async credential supply are native conveniences."
+    },
+    {
+      "kind": "native-adaptation",
+      "reason": "JavaScript Workflow symbol serialization is not exposed by Swift. The remaining matching-release test scenarios retain fixtures and assertions."
+    }
+  ],
+  "reviewNote": "Initial full native provider port from integrity-verified @ai-sdk/parallel@3.0.9 with exact matching-release tests at 8bc7652cdb13fc84722666eb93f45acd0d131eee. Complete file and scenario dispositions in Porting/integration.json. This is fixture-backed parity, not live-service verification.",
+  "canonicalOnlyReferences": [],
+  "canonicalDirectory": "Packages/swift-ai-parallel"
+}

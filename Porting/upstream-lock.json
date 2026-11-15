@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "packages": [
+    {
+      "name": "@ai-sdk/parallel",
+      "reviewedVersion": "3.0.9",
+      "ledgerKind": "provider",
+      "evidence": "Packages/swift-ai-parallel/Porting/map.json; Packages/swift-ai-parallel/Porting/integration.json; ParallelRequestUpstreamTests.swift; ParallelResponseUpstreamTests.swift",
+      "reviewStatus": "reviewed",
+      "archiveIntegrity": "sha512-d+L5kJ3qme2MbzeKkpdyvugfXnnQBvZBt7wUo/q9emF3wdq+vI53WzHmW8vkq10qqOryOZGJurodyzvuqtn/lw==",
+      "sourceRef": "npm:@ai-sdk/parallel@3.0.9",
+      "testRef": "8bc7652cdb13fc84722666eb93f45acd0d131eee",
+      "testRefRelationship": "matching-release",
+      "contractFamilies": [
+        "DecisionModelV4",
+        "ProviderV4"
+      ],
+      "contractReview": "2026-11-15: full published Decision/Provider V4 surface reviewed; exact release tests translated with original verified fixture. JavaScript Workflow symbol serialization excluded explicitly; no live-service claim."
+    }
+  ]
+}

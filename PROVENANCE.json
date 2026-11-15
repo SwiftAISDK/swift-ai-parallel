@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "package": "swift-ai-parallel",
+  "version": "1.0.0",
+  "releaseID": "weekly-upstream-20261115",
+  "source": {
+    "commit": "1e543b35e0259a5bda888665dacf2d4a7f1bb0ed",
+    "baseCommit": "1e543b35e0259a5bda888665dacf2d4a7f1bb0ed",
+    "workingTree": false,
+    "inputsSHA256": "5508ffc6347bffaed13fb29409eb856df9a7796d3ebdcb6f623d1e8871b52999"
+  },
+  "dependencies": [
+    {
+      "package": "swift-ai-core",
+      "from": "1.4.0"
+    }
+  ],
+  "changes": [
+    {
+      "id": "weekly-upstream-20261115",
+      "notes": "Add native web-grounded Decision V4 with boolean/choice/score questions, full-precision probabilities, refusals, citations/excerpts, confidence/legends and usage. Retain the original release fixture and all portable matching-release 3.0.9 test scenarios. Support lazy static/environment/async credentials and custom endpoints/headers. Validation passed: node Scripts/test-packages.mjs (55 owning packages, 2451 owning tests and 1736 compatibility tests), generation checks, 27 tooling tests, isolation/version checks, deterministic exports and minimum-dependency consumers. Documentation check/build passed (104 pages). Publication is gated by exact-source Swift 6.3.3 CI; subsequent public refs and clients are recorded in Docs/ReleaseVerification20261115.json. Paid/live-service checks were not run; this delta does not claim full-package parity.",
+      "compatibility": "Initial independent SwiftPM package 1.0.0. Requires swift-ai-core 1.4.0. Existing package selectors remain unchanged. JavaScript workflow/lifecycle-only exclusions and native representation differences are documented."
+    }
+  ],
+  "canonicalDirectory": "Packages/swift-ai-parallel",
+  "upstream": [
+    {
+      "name": "@ai-sdk/parallel",
+      "reviewedVersion": "3.0.9",
+      "ledgerKind": "provider",
+      "evidence": "Packages/swift-ai-parallel/Porting/map.json; Packages/swift-ai-parallel/Porting/integration.json; ParallelRequestUpstreamTests.swift; ParallelResponseUpstreamTests.swift",
+      "reviewStatus": "reviewed",
+      "archiveIntegrity": "sha512-d+L5kJ3qme2MbzeKkpdyvugfXnnQBvZBt7wUo/q9emF3wdq+vI53WzHmW8vkq10qqOryOZGJurodyzvuqtn/lw==",
+      "sourceRef": "npm:@ai-sdk/parallel@3.0.9",
+      "testRef": "8bc7652cdb13fc84722666eb93f45acd0d131eee",
+      "testRefRelationship": "matching-release",
+      "contractFamilies": [
+        "DecisionModelV4",
+        "ProviderV4"
+      ],
+      "contractReview": "2026-11-15: full published Decision/Provider V4 surface reviewed; exact release tests translated with original verified fixture. JavaScript Workflow symbol serialization excluded explicitly; no live-service claim."
+    }
+  ],
+  "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
+  "canonicalInputs": [
+    {
+      "canonicalPath": ".github/workflows/package-check.yml",
+      "sha256": "7ff448e130f7aed96c38accdf828b6d993997ebc5317358347e9a70a649e67ca"
+    },
+    {
+      "canonicalPath": "LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-parallel/Package.swift",
+      "sha256": "6b4ffcb1dd62c1e241e28f13688caf040512ce994121ca3486b0f669adcab62c"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-parallel/Porting/map.json",
+      "sha256": "040c3349b46454db82867b0187c5a2482037492bb9c560b4eaa602515097961f"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-parallel/README.md",
+      "sha256": "c01b058353f7cebf410579557b237440bec7338c684dcb7a04d9b6b83babff3b"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-parallel/Sources/SwiftAIParallel/DecisionParallelModel.swift",
+      "sha256": "ff2acc76606f4ff80adc2ee4d7a3a445290b6aeec33fee21ae165e1f953e04bb"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-parallel/Sources/SwiftAIParallel/ParallelOptions.swift",
+      "sha256": "11f4d87e4cf6990f1df1aa1139ea85dfeb86ac128da5b151aa68c7d0513131e2"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-parallel/Sources/SwiftAIParallel/ParallelProvider.swift",
+      "sha256": "c8370cf333f831fd994e6492ad579d36ec99778d0f53da23bc205392f90c4070"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-parallel/Sources/SwiftAIParallel/ParallelResponse.swift",
+      "sha256": "4a6fe58351beaa4e51852a62513c5531643b11ea693c183ed00985a188abc6c0"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-parallel/Tests/SwiftAIParallelTests/Fixtures/decisions.json",
+      "sha256": "afdeb0ca7d893253db772392b5d9e79941079636e706db251dc96d1bf712b3a5"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-parallel/Tests/SwiftAIParallelTests/ParallelNativeTests.swift",
+      "sha256": "ed90c9d2afa5fd158c3443050baf951beed372a59ac4e7af7cd1c2fa9ca381ee"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-parallel/Tests/SwiftAIParallelTests/ParallelRequestUpstreamTests.swift",
+      "sha256": "561fa04d82ed1bc970a8175e36440f5be2f8c1f2e01334149df3ab9d8fa196c0"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-parallel/Tests/SwiftAIParallelTests/ParallelResponseUpstreamTests.swift",
+      "sha256": "00b14012b85f269ecbd2b7ae438896f25164b97e795d5408c3bf301f6c6b6588"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-parallel/Tests/SwiftAIParallelTests/ParallelTestSupport.swift",
+      "sha256": "0f7646223938d7dce4b804de32e53b74e017a2443ef2ca201e529d76ff82933e"
+    }
+  ]
+}
