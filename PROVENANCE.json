@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-parallel",
-  "version": "1.0.0",
-  "releaseID": "weekly-upstream-20261115",
+  "version": "1.0.1",
+  "releaseID": "weekly-upstream-20261122",
   "source": {
-    "commit": "1e543b35e0259a5bda888665dacf2d4a7f1bb0ed",
-    "baseCommit": "1e543b35e0259a5bda888665dacf2d4a7f1bb0ed",
+    "commit": "73e28c7d4106338c3030bc36700c5922aeb2ebd9",
+    "baseCommit": "73e28c7d4106338c3030bc36700c5922aeb2ebd9",
     "workingTree": false,
-    "inputsSHA256": "5508ffc6347bffaed13fb29409eb856df9a7796d3ebdcb6f623d1e8871b52999"
+    "inputsSHA256": "5b64cfae284ecf9a081f1c08d5b5dff83915b3c57b62669a3408e51a52961cb5"
   },
   "dependencies": [
     {
@@ -17,28 +17,28 @@
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261115",
-      "notes": "Add native web-grounded Decision V4 with boolean/choice/score questions, full-precision probabilities, refusals, citations/excerpts, confidence/legends and usage. Retain the original release fixture and all portable matching-release 3.0.9 test scenarios. Support lazy static/environment/async credentials and custom endpoints/headers. Validation passed: node Scripts/test-packages.mjs (55 owning packages, 2451 owning tests and 1736 compatibility tests), generation checks, 27 tooling tests, isolation/version checks, deterministic exports and minimum-dependency consumers. Documentation check/build passed (104 pages). Publication is gated by exact-source Swift 6.3.3 CI; subsequent public refs and clients are recorded in Docs/ReleaseVerification20261115.json. Paid/live-service checks were not run; this delta does not claim full-package parity.",
-      "compatibility": "Initial independent SwiftPM package 1.0.0. Requires swift-ai-core 1.4.0. Existing package selectors remain unchanged. JavaScript workflow/lifecycle-only exclusions and native representation differences are documented."
+      "id": "weekly-upstream-20261122",
+      "notes": "Align the provider request identity with @ai-sdk/parallel 3.0.11 after comparing source, declarations and matching-release tests against 3.0.9. Offline validation passed: node Scripts/test-packages.mjs (56 packages, 3672 owning tests and 1760 compatibility tests), generation, tooling, isolation, and version selection. See Docs/Archive/WeeklyUpstreamAudit20261122.md for retained gaps. Paid provider calls were skipped.",
+      "compatibility": "Source-compatible request-header update."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-parallel",
   "upstream": [
     {
       "name": "@ai-sdk/parallel",
-      "reviewedVersion": "3.0.9",
+      "reviewedVersion": "3.0.11",
       "ledgerKind": "provider",
-      "evidence": "Packages/swift-ai-parallel/Porting/map.json; Packages/swift-ai-parallel/Porting/integration.json; ParallelRequestUpstreamTests.swift; ParallelResponseUpstreamTests.swift",
+      "evidence": "Packages/swift-ai-parallel/Porting/map.json; Packages/swift-ai-parallel/Porting/integration.json; ParallelRequestUpstreamTests.swift; ParallelResponseUpstreamTests.swift; 2026-11-22 delta: Docs/Archive/WeeklyUpstreamAudit20261122.json",
       "reviewStatus": "reviewed",
-      "archiveIntegrity": "sha512-d+L5kJ3qme2MbzeKkpdyvugfXnnQBvZBt7wUo/q9emF3wdq+vI53WzHmW8vkq10qqOryOZGJurodyzvuqtn/lw==",
-      "sourceRef": "npm:@ai-sdk/parallel@3.0.9",
-      "testRef": "8bc7652cdb13fc84722666eb93f45acd0d131eee",
+      "archiveIntegrity": "sha512-1N+I2NTAirquT7N6ZANeXp+oU+Tqm7v1nD6tYRZXdQsI6Ly3GP51/M7Yf4qKTuiSgEhTtuB2TSdcPbl9b9lCzw==",
+      "sourceRef": "npm:@ai-sdk/parallel@3.0.11",
+      "testRef": "3dad57f204c7332178d28c3467c7311875b66a3e",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "DecisionModelV4",
         "ProviderV4"
       ],
-      "contractReview": "2026-11-15: full published Decision/Provider V4 surface reviewed; exact release tests translated with original verified fixture. JavaScript Workflow symbol serialization excluded explicitly; no live-service claim."
+      "contractReview": "2026-11-22: reviewed the published source and declarations and the matching-release test diffs. Native evidence and explicitly retained coverage gaps are in Docs/Archive/WeeklyUpstreamAudit20261122.json."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -61,7 +61,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-parallel/README.md",
-      "sha256": "c01b058353f7cebf410579557b237440bec7338c684dcb7a04d9b6b83babff3b"
+      "sha256": "9b4d8a38abad474035bf2b8f8b8a6da5a2a10a97bc7e38b3b434326ce5ddc8ed"
     },
     {
       "canonicalPath": "Packages/swift-ai-parallel/Sources/SwiftAIParallel/DecisionParallelModel.swift",
@@ -73,7 +73,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-parallel/Sources/SwiftAIParallel/ParallelProvider.swift",
-      "sha256": "c8370cf333f831fd994e6492ad579d36ec99778d0f53da23bc205392f90c4070"
+      "sha256": "a2aa13e777eb5e6633bc430b8989a21759921242abd0701a84cf223388c064d0"
     },
     {
       "canonicalPath": "Packages/swift-ai-parallel/Sources/SwiftAIParallel/ParallelResponse.swift",
@@ -85,11 +85,11 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-parallel/Tests/SwiftAIParallelTests/ParallelNativeTests.swift",
-      "sha256": "ed90c9d2afa5fd158c3443050baf951beed372a59ac4e7af7cd1c2fa9ca381ee"
+      "sha256": "ef5be69225f2d41139893e97830e64c61aaed107833b5763bb1d77ab1e943d84"
     },
     {
       "canonicalPath": "Packages/swift-ai-parallel/Tests/SwiftAIParallelTests/ParallelRequestUpstreamTests.swift",
-      "sha256": "561fa04d82ed1bc970a8175e36440f5be2f8c1f2e01334149df3ab9d8fa196c0"
+      "sha256": "1131b7d214a55d0a5a0007c1f0f374a4bca7fb36c057b27ed781f43096b86080"
     },
     {
       "canonicalPath": "Packages/swift-ai-parallel/Tests/SwiftAIParallelTests/ParallelResponseUpstreamTests.swift",

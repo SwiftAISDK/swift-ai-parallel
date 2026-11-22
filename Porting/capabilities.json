@@ -2,6 +2,7 @@
   {
     "order": 60,
     "providerID": "parallel",
+    "displayName": "Parallel",
     "upstreamPackage": "@ai-sdk/parallel",
     "factoryNames": [
       "AIProviders.parallel",
@@ -13,6 +14,12 @@
     ],
     "files": false,
     "skills": false,
-    "notes": "Parallel 3.0.9 native web-grounded Decision V4: boolean/choice/score, full-precision answers, refusal, shared citations/excerpts, confidence/legends/usage, configurable mode/base URL, lazy x-api-key auth and structured errors. Files/box and JavaScript Workflow symbol serialization are unsupported."
+    "credentials": [
+      {
+        "env": "PARALLEL_API_KEY",
+        "description": "API key, sent as x-api-key. Required unless passed in settings; read when a request is made."
+      }
+    ],
+    "notes": "Parallel's web-grounded decision models answer Boolean, Choice and Score questions with shared web citations and confidence. Parallel offers decisions only; there are no text, media or embedding models."
   }
 ]
