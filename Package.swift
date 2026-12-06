@@ -10,7 +10,7 @@ let package = Package(
         .library(name: "SwiftAIParallel", targets: ["SwiftAIParallel"])
     ],
     dependencies: [
-        .package(url: "https://github.com/SwiftAISDK/swift-ai-core.git", from: "1.4.0")
+        .package(url: "https://github.com/SwiftAISDK/swift-ai-core.git", from: "1.9.0")
     ],
     targets: [
         .target(name: "SwiftAIParallel", dependencies: [.product(name: "SwiftAIProvider", package: "swift-ai-core"), .product(name: "SwiftAITransport", package: "swift-ai-core"), .product(name: "SwiftAIProviderUtilities", package: "swift-ai-core")]),

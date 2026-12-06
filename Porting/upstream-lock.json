@@ -3,19 +3,19 @@
   "packages": [
     {
       "name": "@ai-sdk/parallel",
-      "reviewedVersion": "3.0.13",
+      "reviewedVersion": "3.0.16",
       "ledgerKind": "provider",
-      "evidence": "Packages/swift-ai-parallel/Porting/map.json; Packages/swift-ai-parallel/Porting/integration.json; ParallelRequestUpstreamTests.swift; ParallelResponseUpstreamTests.swift; 2026-11-29 delta: Docs/Archive/WeeklyUpstreamAudit20261129.json",
+      "evidence": "Packages/swift-ai-parallel/Porting/map.json; Packages/swift-ai-parallel/Porting/integration.json; ParallelRequestUpstreamTests.swift; ParallelResponseUpstreamTests.swift; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
       "reviewStatus": "reviewed",
-      "archiveIntegrity": "sha512-eEOOTZZY2uvMGyLHVUyfWcyXGZoxXa6KCeeJ5QrUe5rQOTk/ed41pYKbAfAtFs/TyUNtx/Hog0KAx/b3fBg4vg==",
-      "sourceRef": "npm:@ai-sdk/parallel@3.0.13",
-      "testRef": "0411a13df36b20bf6c67c82c1056e99d0e48257b",
+      "archiveIntegrity": "sha512-TImFRo6LNhx6wqpJitKcg+4fJ89Z6sEHVBYEFD+fH0haCHMz/XyQ86WwSqWkzWNr0Al1WiS0QWQACvtQlvzAfQ==",
+      "sourceRef": "npm:@ai-sdk/parallel@3.0.16",
+      "testRef": "e09573d2b8cf418dc03fe5f2a70ee4278ab2a864",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "DecisionModelV4",
         "ProviderV4"
       ],
-      "contractReview": "2026-11-29 examined published source, wire and declaration changes against the exact release test files. See Docs/Archive/WeeklyUpstreamAudit20261129.json for translated cases, unchanged coverage and limits."
+      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
     }
   ]
 }
