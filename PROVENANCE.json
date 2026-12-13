@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-parallel",
-  "version": "1.1.0",
-  "releaseID": "weekly-upstream-20261206",
+  "version": "1.1.1",
+  "releaseID": "weekly-upstream-20261213",
   "source": {
-    "commit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
-    "baseCommit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
+    "commit": "3952c6803df060bf4bbf729b0908717f1228a11b",
+    "baseCommit": "3952c6803df060bf4bbf729b0908717f1228a11b",
     "workingTree": false,
-    "inputsSHA256": "88a3578f186faee06c0e0a35568011f2f5dc3dace80922669b8772a51934a37a"
+    "inputsSHA256": "f7b6b85f01b82b790b836c46ecfdfcb546ac740f0ac3cef007baba4143dfd606"
   },
   "dependencies": [
     {
@@ -17,28 +17,28 @@
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261206",
-      "notes": "Expose the published model capability lookup and align the native npm request identity. Upstream evidence reviewed against @ai-sdk/parallel 3.0.16.",
-      "compatibility": "Additive Swift interfaces and model capabilities with a compatible dependency range. Minimums increase for swift-ai-core 1.4.0 to 1.9.0."
+      "id": "weekly-upstream-20261213",
+      "notes": "Refresh the @ai-sdk/parallel request identity to 3.0.20.",
+      "compatibility": "The version in the provider User-Agent changes. The request body and public API are unchanged."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-parallel",
   "upstream": [
     {
       "name": "@ai-sdk/parallel",
-      "reviewedVersion": "3.0.16",
+      "reviewedVersion": "3.0.20",
       "ledgerKind": "provider",
-      "evidence": "Packages/swift-ai-parallel/Porting/map.json; Packages/swift-ai-parallel/Porting/integration.json; ParallelRequestUpstreamTests.swift; ParallelResponseUpstreamTests.swift; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
+      "evidence": "Packages/swift-ai-parallel/Porting/map.json; Packages/swift-ai-parallel/Porting/integration.json; ParallelRequestUpstreamTests.swift; ParallelResponseUpstreamTests.swift; 2026-12-13 delta: Docs/Archive/WeeklyUpstreamAudit20261213.json",
       "reviewStatus": "reviewed",
-      "archiveIntegrity": "sha512-TImFRo6LNhx6wqpJitKcg+4fJ89Z6sEHVBYEFD+fH0haCHMz/XyQ86WwSqWkzWNr0Al1WiS0QWQACvtQlvzAfQ==",
-      "sourceRef": "npm:@ai-sdk/parallel@3.0.16",
-      "testRef": "e09573d2b8cf418dc03fe5f2a70ee4278ab2a864",
+      "archiveIntegrity": "sha512-Y26f1KEsaT+dEJHqR8cXTC28nRBQj5iaWWcqRhDHdU/u9V9QBezszmtxinHY79SDVurHqOKJvobN0qgn71hsHg==",
+      "sourceRef": "npm:@ai-sdk/parallel@3.0.20",
+      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "DecisionModelV4",
         "ProviderV4"
       ],
-      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
+      "contractReview": "Published JavaScript is identical after normalizing the package version. Refresh the @ai-sdk/parallel request identity to 3.0.20."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -73,7 +73,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-parallel/Sources/SwiftAIParallel/ParallelProvider.swift",
-      "sha256": "4ee2b88b4c638e52fe3bf644004b3b482857ba1f49fa73fe4a990f7a6c86c8b4"
+      "sha256": "15f794a2d076f6d3d98a39a94110c3b2a731c8de80c059e5471fe6f6611c22fc"
     },
     {
       "canonicalPath": "Packages/swift-ai-parallel/Sources/SwiftAIParallel/ParallelResponse.swift",
@@ -81,7 +81,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-parallel/Sources/SwiftAIParallel/PublishedModelCapabilities.swift",
-      "sha256": "d4e77d10ca5d42a377fae6afb74676a1e9d7164355f25437d56fbe15f124028b"
+      "sha256": "350097065e9d296246270821cd45f3a01d1bde11268ef14e0fb56ac6929db4a5"
     },
     {
       "canonicalPath": "Packages/swift-ai-parallel/Tests/SwiftAIParallelTests/Fixtures/decisions.json",
@@ -89,11 +89,11 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-parallel/Tests/SwiftAIParallelTests/ParallelNativeTests.swift",
-      "sha256": "0da61853ef5516b11137cc7521659c8dd0613cced5d52f3c8bec84f8ae191bcf"
+      "sha256": "f3e899e5810108e5604eec753d9b93353b719065e90664552f09b5511d49001f"
     },
     {
       "canonicalPath": "Packages/swift-ai-parallel/Tests/SwiftAIParallelTests/ParallelRequestUpstreamTests.swift",
-      "sha256": "2da519f3fcf1ce8a42c71996b94f083094fb739ab759e76759567f41c1a34024"
+      "sha256": "8af1d1991c5b07d0795e82c68d37d45dbd7d9c6f4414954d320917d9dbe56ab4"
     },
     {
       "canonicalPath": "Packages/swift-ai-parallel/Tests/SwiftAIParallelTests/ParallelResponseUpstreamTests.swift",
