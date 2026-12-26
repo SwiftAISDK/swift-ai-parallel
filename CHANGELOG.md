@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.1.1
+## 1.1.2
 
-- Refresh the @ai-sdk/parallel request identity to 3.0.20.
-  Compatibility: The version in the provider User-Agent changes. The request body and public API are unchanged.
+- Refresh @ai-sdk/parallel request identification.
+  Compatibility: Retain the existing Swift model interfaces. Requires SwiftAI core 2.0.0.
